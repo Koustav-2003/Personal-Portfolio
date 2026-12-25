@@ -1,30 +1,44 @@
-# Koustav Pattanayak — Portfolio
+# Koustav Pattanayak — Personal Portfolio
 
-A responsive portfolio built with React and Vite.
+A personal portfolio showcasing my AI and machine learning projects, technical skills, certifications, and education.
 
-## Run locally
+## Live Website
 
-1. Install Node.js if needed.
-2. Open a terminal in this folder.
-3. Run `npm install`.
-4. Run `npm run dev` and open the local URL shown in the terminal.
+[View my portfolio](https://personal-portfolio-cyan-gamma-99.vercel.app/)
 
-## Add certificate links
+## Featured Projects
 
-Open `src/certifications.js` and put each certificate's URL between the quotes next to `url`. For example:
+- **Developer Assistant** — A source-aware assistant that searches for relevant documentation and provides cited answers.
+- **PaperLens** — A research assistant that answers questions across uploaded papers using retrieval-augmented generation.
+- **CV Score Analyzer** — A tool that compares a CV with a job description and highlights skill matches and areas for improvement.
 
-```js
-url: 'https://www.coursera.org/account/accomplishments/...',
+## Built With
+
+- React
+- Vite
+- CSS
+- Lucide React
+- Vercel
+
+## Run Locally
+
+Clone the repository:
+
+```bash
+git clone https://github.com/Koustav-2003/Personal-Portfolio.git
+cd Personal-Portfolio
 ```
 
-Save the file. A certificate becomes clickable once its URL is set. Empty URLs display a normal non-clickable certificate. Update titles and issuing organizations if needed.
+Install dependencies and start the development server:
 
-## Edit projects and contact details
+```bash
+npm install
+npm run dev
+```
 
-Project descriptions and links are in `src/main.jsx`. Styling is in `src/style.css`. The LinkedIn, GitHub and email links appear near the bottom of `src/main.jsx`.
+Open the local URL shown in your terminal.
 
-## Production build
+## Contact
 
-Run `npm run build`. The `dist` folder contains the compiled website and can be deployed to a static hosting provider.
-
-This ZIP contains a copy of the source only; changing it does not update an existing hosted preview automatically.
+- GitHub: [Koustav-2003](https://github.com/Koustav-2003)
+- Email: [iamksv2003@gmail.com](mailto:iamksv2003@gmail.com)
